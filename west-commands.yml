@@ -1,0 +1,6 @@
+west-commands:
+  - file: west_command.py
+    commands:
+      - name: zed
+        class: Zed
+        help: Zephyr integration for the Zed editor
